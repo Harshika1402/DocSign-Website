@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Explore DocSign's featured projects and case studies. See how we transform document workflows across industries.">
+    <meta name="keywords" content="e-signature case studies, digital signature projects, document automation success">
+
+    <title>Projects - DocSign</title>
+
+    <!-- Favicon -->
+    <link rel="icon" type="image/svg+xml"
+        href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>📝</text></svg>">
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+
+    <!-- AOS (Animate On Scroll) CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/styles.css">
+
+    <!-- Theme Script (Prevent FOUC) -->
+    <script>
+        (function () {
+            const savedTheme = localStorage.getItem('theme');
+            if (savedTheme) {
+                document.documentElement.setAttribute('data-theme', savedTheme);
+            } else if (window.matchMedia('(prefers-color-scheme: dark)').matches) {
+                document.documentElement.setAttribute('data-theme', 'dark');
+            }
+        })();
+    </script>
+</head>
+
+<body>
+    <div class="mesh-background" aria-hidden="true"></div>
+
+    <!-- ============================================
+       NAVIGATION
+       ============================================ -->
+    <nav class="navbar">
+        <div class="navbar-container">
+            <a href="index.html" class="navbar-logo">
+                <div class="logo-icon">
+                    <svg viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <path d="M10 5L30 15L10 25L10 5Z" fill="white" />
+                        <path d="M10 15L30 25L10 35L10 15Z" fill="white" fill-opacity="0.5" />
+                    </svg>
+                </div>
+                <span>DocSign</span>
+            </a>
+
+            <ul class="navbar-menu">
+                <li class="has-dropdown"><a href="index.html" class="navbar-link">Home <span class="arrow"></span></a>
+                </li>
+                <li class="has-dropdown"><a href="company.html" class="navbar-link">Company <span
+                            class="arrow"></span></a></li>
+                <li class="has-dropdown"><a href="features.html" class="navbar-link">Services <span
+                            class="arrow"></span></a></li>
+                <li class="has-dropdown"><a href="projects.html" class="navbar-link active">Projects <span
+                            class="arrow"></span></a></li>
+                <li class="has-dropdown"><a href="blog.html" class="navbar-link">Blog <span class="arrow"></span></a>
+                </li>
+                <li><a href="contact.html" class="navbar-link">Contacts</a></li>
+            </ul>
+
+            <div class="navbar-right">
+                <div class="nav-icon-group">
+                    <button class="nav-icon-btn cart-icon" aria-label="Cart">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M16 11V7a4 4 0 00-8 0v4M5 9h14l1 12H4L5 9z"></path>
+                        </svg>
+                        <span class="cart-badge">0</span>
+                    </button>
+                    <button class="nav-icon-btn search-icon" aria-label="Search">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"></path>
+                        </svg>
+                    </button>
+                    <button class="theme-toggle" aria-label="Toggle dark mode">
+                        <svg class="sun-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M12 3v1m0 16v1m9-9h-1M4 12H3m15.364-6.364l-.707.707M6.343 17.657l-.707.707m12.728 0l-.707-.707M6.343 6.343l-.707-.707M12 5a7 7 0 100 14 7 7 0 000-14z">
+                            </path>
+                        </svg>
+                        <svg class="moon-icon w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                d="M20.354 15.354A9 9 0 018.646 3.646 9.003 9.003 0 0012 21a9.003 9.003 0 008.354-5.646z">
+                            </path>
+                        </svg>
+                    </button>
+                </div>
+
+                <div class="nav-contact-info">
+                    <div class="contact-text">
+                        <span>Have Any Questions?</span>
+                        <strong>+1-800-456-478-23</strong>
+                    </div>
+                    <svg class="w-8 h-8 phone-pulse" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5"
+                            d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z">
+                        </path>
+                    </svg>
+                </div>
+
+                <a href="#" class="btn btn-quote">Free Quote</a>
+
+                <button class="mobile-menu-toggle" aria-label="Toggle mobile menu">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <!-- ============================================
+       HERO SECTION
+       ============================================ -->
+    <section class="relative overflow-hidden bg-white pt-40 pb-20 border-b border-gray-100">
+        <div class="container mx-auto px-6 text-center">
+            <div data-aos="fade-up">
+                <h1 class="text-4xl md:text-6xl font-black mb-8 text-secondary tracking-tight uppercase">
+                    Success <span class="text-primary">Stories</span>
+                </h1>
+                <p class="text-lg md:text-xl text-gray-600 mb-12 max-w-2xl mx-auto uppercase tracking-widest">
+                    See how leading organizations are redefining document workflows with DocSign.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+       PROJECT FILTER
+       ============================================ -->
+    <section class="py-12 bg-theme-surface">
+        <div class="container mx-auto px-6">
+            <div class="flex flex-wrap justify-center gap-4 mb-16" data-aos="fade-up">
+                <button
+                    class="px-6 py-2 rounded-full border-2 border-indigo-600 bg-indigo-600 text-white font-bold transition hover:bg-indigo-700">All
+                    Projects</button>
+                <button
+                    class="px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-bold hover:border-primary hover:text-primary transition">Enterprise</button>
+                <button
+                    class="px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-bold hover:border-primary hover:text-primary transition">Healthcare</button>
+                <button
+                    class="px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-bold hover:border-primary hover:text-primary transition">Legal</button>
+                <button
+                    class="px-6 py-2 rounded-full border-2 border-gray-200 text-gray-600 font-bold hover:border-primary hover:text-primary transition">Finance</button>
+            </div>
+
+            <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-10">
+                <!-- Project 1 -->
+                <div class="group bg-theme-surface rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-800"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?w=800&h=600&fit=crop"
+                            alt="Global Tech Corp"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-gray-900 shadow-lg">
+                            Enterprise</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary group-hover:text-primary transition">Global
+                            Tech Corp</h3>
+                        <p class="text-gray-500 mb-6 font-medium">Streamlining international contract management for
+                            10,000+ employees across 20 countries.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-2xl font-black text-primary">85%</span>
+                                <span class="text-[10px] text-gray-400 uppercase tracking-widest font-bold">FAstER
+                                    CLOSING</span>
+                            </div>
+                            <a href="#"
+                                class="w-12 h-12 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center group-hover:bg-primary group-hover:text-white transition shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="group bg-theme-surface rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-800"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1538108149393-fbbd81895907?w=800&h=600&fit=crop"
+                            alt="HealthTrust Systems"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-gray-900 shadow-lg">
+                            Healthcare</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary group-hover:text-primary transition">
+                            HealthTrust Systems</h3>
+                        <p class="text-gray-500 mb-6 font-medium">HIPAA-compliant document portal for secure patient
+                            records and consent forms.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-2xl font-black text-indigo-500">100%</span>
+                                <span
+                                    class="text-[10px] text-gray-400 uppercase tracking-widest font-bold">COMPLIANCE</span>
+                            </div>
+                            <a href="#"
+                                class="w-12 h-12 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center group-hover:bg-indigo-500 group-hover:text-white transition shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="group bg-theme-surface rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-800"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1589829545856-d10d557cf95f?w=800&h=600&fit=crop"
+                            alt="Sterling Legal"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-gray-900 shadow-lg">
+                            Legal</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary group-hover:text-primary transition">Sterling
+                            Legal</h3>
+                        <p class="text-gray-500 mb-6 font-medium">Accelerating litigation workflows with tamper-proof
+                            digital originals and automated audit trails.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-2xl font-black text-purple-500">$2M+</span>
+                                <span class="text-[10px] text-gray-400 uppercase tracking-widest font-bold">ANnUAL
+                                    SAVINGS</span>
+                            </div>
+                            <a href="#"
+                                class="w-12 h-12 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center group-hover:bg-purple-500 group-hover:text-white transition shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="group bg-theme-surface rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-800"
+                    data-aos="fade-up" data-aos-delay="100">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&h=600&fit=crop"
+                            alt="Nexus Finance"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-gray-900 shadow-lg">
+                            Finance</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary group-hover:text-primary transition">Nexus
+                            Finance</h3>
+                        <p class="text-gray-500 mb-6 font-medium">Automating loan applications and approval workflows
+                            with bank-level identity verification.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-2xl font-black text-emerald-500">60%</span>
+                                <span class="text-[10px] text-gray-400 uppercase tracking-widest font-bold">REDUCed OPS
+                                    COST</span>
+                            </div>
+                            <a href="#"
+                                class="w-12 h-12 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center group-hover:bg-emerald-500 group-hover:text-white transition shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="group bg-theme-surface rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-800"
+                    data-aos="fade-up" data-aos-delay="200">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?w=800&h=600&fit=crop"
+                            alt="EduCloud"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-gray-900 shadow-lg">
+                            Education</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary group-hover:text-primary transition">EduCloud
+                        </h3>
+                        <p class="text-gray-500 mb-6 font-medium">Digitalizing student enrollment and faculty contracts
+                            for 500+ universities worldwide.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-2xl font-black text-blue-500">200K+</span>
+                                <span class="text-[10px] text-gray-400 uppercase tracking-widest font-bold">STUdENTS
+                                    SERVED</span>
+                            </div>
+                            <a href="#"
+                                class="w-12 h-12 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center group-hover:bg-blue-500 group-hover:text-white transition shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Project 6 -->
+                <div class="group bg-theme-surface rounded-3xl overflow-hidden shadow-xl border border-gray-100 dark:border-gray-800"
+                    data-aos="fade-up" data-aos-delay="300">
+                    <div class="relative overflow-hidden h-64">
+                        <img src="https://images.unsplash.com/photo-1560518883-ce09059eeffa?w=800&h=600&fit=crop"
+                            alt="Skyline Real Estate"
+                            class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-110">
+                        <div
+                            class="absolute top-4 left-4 bg-white/90 backdrop-blur-md px-4 py-1 rounded-full text-xs font-bold text-gray-900 shadow-lg">
+                            Real Estate</div>
+                    </div>
+                    <div class="p-8">
+                        <h3 class="text-2xl font-bold mb-4 text-secondary group-hover:text-primary transition">Skyline
+                            Real Estate</h3>
+                        <p class="text-gray-500 mb-6 font-medium">Enabling remote property closings with legally-binding
+                            mobile signatures and notary support.</p>
+                        <div class="flex items-center justify-between">
+                            <div class="flex flex-col">
+                                <span class="text-2xl font-black text-rose-500">48HR</span>
+                                <span class="text-[10px] text-gray-400 uppercase tracking-widest font-bold">AVg. CLOSING
+                                    TIME</span>
+                            </div>
+                            <a href="#"
+                                class="w-12 h-12 bg-gray-100 dark:bg-gray-800 rounded-full flex items-center justify-center group-hover:bg-rose-500 group-hover:text-white transition shadow-sm">
+                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M14 5l7 7m0 0l-7 7m7-7H3"></path>
+                                </svg>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+       IMPACT METRICS
+       ============================================ -->
+    <section class="section bg-secondary text-white py-32 overflow-hidden relative">
+        <!-- Decorative Background -->
+        <div class="absolute inset-0 opacity-10">
+            <div
+                class="absolute top-0 left-0 w-full h-full bg-[radial-gradient(ellipse_at_center,_var(--tw-gradient-stops))] from-blue-900/40 via-secondary to-transparent">
+            </div>
+        </div>
+
+        <!-- Floating Shapes -->
+        <div class="absolute top-20 left-10 w-32 h-32 bg-primary/10 rounded-full blur-3xl animate-pulse"></div>
+        <div class="absolute bottom-20 right-10 w-40 h-40 bg-indigo-500/10 rounded-full blur-3xl animate-pulse"
+            style="animation-delay: 1s;"></div>
+
+        <div class="container mx-auto px-6 relative z-10">
+            <!-- Section Header -->
+            <div class="text-center mb-20" data-aos="fade-up">
+                <h2 class="text-4xl md:text-5xl font-black mb-6">Platform Impact Across All Projects</h2>
+                <p class="text-gray-400 text-lg max-w-2xl mx-auto">Trusted by organizations worldwide to streamline
+                    their document workflows and drive measurable results.</p>
+            </div>
+
+            <!-- Metrics Grid -->
+            <div class="grid md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <!-- Metric 1 -->
+                <div class="relative group" data-aos="fade-up" data-aos-delay="100">
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div
+                            class="w-16 h-16 bg-primary/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8 text-primary" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12h6m-6 4h6m2 5H7a2 2 0 01-2-2V5a2 2 0 012-2h5.586a1 1 0 01.707.293l5.414 5.414a1 1 0 01.293.707V19a2 2 0 01-2 2z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="text-6xl font-black text-primary mb-4 leading-none">500M+</div>
+                        <div class="text-gray-400 uppercase tracking-widest text-xs font-bold mb-3">DOCUMENTS PROCESSED
+                        </div>
+                        <p class="text-gray-500 text-sm">Securely signed and managed across our global platform</p>
+                    </div>
+                </div>
+
+                <!-- Metric 2 -->
+                <div class="relative group" data-aos="fade-up" data-aos-delay="200">
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div
+                            class="w-16 h-16 bg-indigo-500/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8 text-indigo-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="text-6xl font-black text-indigo-400 mb-4 leading-none">150K+</div>
+                        <div class="text-gray-400 uppercase tracking-widest text-xs font-bold mb-3">GLOBAL ENTERPRISES
+                        </div>
+                        <p class="text-gray-500 text-sm">Organizations trust DocSign for critical workflows</p>
+                    </div>
+                </div>
+
+                <!-- Metric 3 -->
+                <div class="relative group" data-aos="fade-up" data-aos-delay="300">
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div
+                            class="w-16 h-16 bg-purple-500/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8 text-purple-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="text-6xl font-black text-purple-400 mb-4 leading-none">99.9%</div>
+                        <div class="text-gray-400 uppercase tracking-widest text-xs font-bold mb-3">SYSTEM UPTIME</div>
+                        <p class="text-gray-500 text-sm">Enterprise-grade reliability you can depend on</p>
+                    </div>
+                </div>
+
+                <!-- Metric 4 -->
+                <div class="relative group" data-aos="fade-up" data-aos-delay="400">
+                    <div
+                        class="bg-white/5 backdrop-blur-sm border border-white/10 rounded-2xl p-8 hover:bg-white/10 transition-all duration-300 hover:scale-105 hover:shadow-2xl">
+                        <div
+                            class="w-16 h-16 bg-emerald-500/20 rounded-xl flex items-center justify-center mb-6 group-hover:scale-110 transition-transform">
+                            <svg class="w-8 h-8 text-emerald-400" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                    d="M12 8c-1.657 0-3 .895-3 2s1.343 2 3 2 3 .895 3 2-1.343 2-3 2m0-8c1.11 0 2.08.402 2.599 1M12 8V7m0 1v8m0 0v1m0-1c-1.11 0-2.08-.402-2.599-1M21 12a9 9 0 11-18 0 9 9 0 0118 0z">
+                                </path>
+                            </svg>
+                        </div>
+                        <div class="text-6xl font-black text-emerald-400 mb-4 leading-none">$5B+</div>
+                        <div class="text-gray-400 uppercase tracking-widest text-xs font-bold mb-3">SAVED IN OPS COSTS
+                        </div>
+                        <p class="text-gray-500 text-sm">Cumulative savings across all customer workflows</p>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Additional Stats Bar -->
+            <div class="mt-16 pt-12 border-t border-white/10" data-aos="fade-up" data-aos-delay="500">
+                <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                    <div>
+                        <div class="text-3xl font-black text-white mb-2">180+</div>
+                        <div class="text-gray-400 text-sm uppercase tracking-wider">Countries</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-black text-white mb-2">24/7</div>
+                        <div class="text-gray-400 text-sm uppercase tracking-wider">Support</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-black text-white mb-2">50+</div>
+                        <div class="text-gray-400 text-sm uppercase tracking-wider">Languages</div>
+                    </div>
+                    <div>
+                        <div class="text-3xl font-black text-white mb-2">100%</div>
+                        <div class="text-gray-400 text-sm uppercase tracking-wider">Compliant</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+       CTA SECTION
+       ============================================ -->
+    <section class="relative overflow-hidden bg-theme-surface py-24">
+        <div class="container mx-auto px-6 text-center" data-aos="zoom-in">
+            <h2 class="text-4xl md:text-5xl font-black mb-8 text-secondary">Ready to Start Your Own Success Story?</h2>
+            <p class="text-xl text-gray-500 mb-12 max-w-2xl mx-auto">Experience the power of elite digital signatures.
+                Join 100,000+ businesses globally.</p>
+            <div class="flex flex-col sm:flex-row gap-6 justify-center">
+                <a href="pricing.html" class="btn btn-primary btn-large shadow-2xl">Get Started Free</a>
+                <a href="contact.html" class="btn btn-outline btn-large">Contact Sales</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================
+       FOOTER
+       ============================================ -->
+    <footer class="bg-gray-900 text-gray-300 py-16">
+        <div class="w-full max-w-[90%] lg:max-w-7xl mx-auto pl-12 pr-6 md:pl-20 md:pr-10">
+            <div class="grid md:grid-cols-4 gap-12 mb-12">
+                <div>
+                    <div class="text-2xl font-bold gradient-text mb-4">DocSign</div>
+                    <p class="text-gray-400 mb-6 font-medium">Secure digital signatures made simple. Transform your
+                        document workflow today.</p>
+                    <div class="flex gap-4">
+                        <a href="#"
+                            class="w-10 h-10 bg-gray-800 rounded-full flex items-center justify-center hover:bg-indigo-600 transition">
+                            <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24">
+                                <path
+                                    d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z" />
+                            </svg>
+                        </a>
+                        <!-- Add other social icons as needed -->
+                    </div>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Product</h4>
+                    <ul class="space-y-3">
+                        <li><a href="features.html" class="hover:text-white transition">Features</a></li>
+                        <li><a href="pricing.html" class="hover:text-white transition">Pricing</a></li>
+                        <li><a href="#" class="hover:text-white transition">API</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Company</h4>
+                    <ul class="space-y-3">
+                        <li><a href="company.html" class="hover:text-white transition">About Us</a></li>
+                        <li><a href="#" class="hover:text-white transition">Careers</a></li>
+                        <li><a href="contact.html" class="hover:text-white transition">Contact</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="text-white font-semibold mb-4">Legal</h4>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="hover:text-white transition">Privacy Policy</a></li>
+                        <li><a href="#" class="hover:text-white transition">Terms of Service</a></li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 pt-8 text-center text-gray-500">
+                <p>&copy; 2026 DocSign. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- AOS (Animate On Scroll) JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({
+            duration: 1000,
+            once: true,
+            offset: 100
+        });
+    </script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/animations.js"></script>
+    <script src="js/mobile-menu.js"></script>
+    <script src="js/main.js"></script>
+    <script src="js/theme-toggle.js"></script>
+
+</body>
+
+</html>
